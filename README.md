@@ -17,6 +17,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [0066-plus-one](https://github.com/sunnykumar022/leetcode-java/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/sunnykumar022/leetcode-java/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/sunnykumar022/leetcode-java/tree/master/0088-merge-sorted-array) |
+| [0118-pascals-triangle](https://github.com/sunnykumar022/leetcode-java/tree/master/0118-pascals-triangle) |
 | [0162-find-peak-element](https://github.com/sunnykumar022/leetcode-java/tree/master/0162-find-peak-element) |
 | [0179-largest-number](https://github.com/sunnykumar022/leetcode-java/tree/master/0179-largest-number) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sunnykumar022/leetcode-java/tree/master/0240-search-a-2d-matrix-ii) |
@@ -201,6 +202,7 @@ My LeetCode solutions in Java with topic -wise organization.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sunnykumar022/leetcode-java/tree/master/0005-longest-palindromic-substring) |
+| [0118-pascals-triangle](https://github.com/sunnykumar022/leetcode-java/tree/master/0118-pascals-triangle) |
 | [0509-fibonacci-number](https://github.com/sunnykumar022/leetcode-java/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/sunnykumar022/leetcode-java/tree/master/0647-palindromic-substrings) |
 ## Math
