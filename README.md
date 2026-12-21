@@ -23,6 +23,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [0240-search-a-2d-matrix-ii](https://github.com/sunnykumar022/leetcode-java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0485-max-consecutive-ones](https://github.com/sunnykumar022/leetcode-java/tree/master/0485-max-consecutive-ones) |
 | [0500-keyboard-row](https://github.com/sunnykumar022/leetcode-java/tree/master/0500-keyboard-row) |
+| [0622-design-circular-queue](https://github.com/sunnykumar022/leetcode-java/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sunnykumar022/leetcode-java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0661-image-smoother](https://github.com/sunnykumar022/leetcode-java/tree/master/0661-image-smoother) |
 | [0704-binary-search](https://github.com/sunnykumar022/leetcode-java/tree/master/0704-binary-search) |
@@ -285,9 +286,11 @@ My LeetCode solutions in Java with topic -wise organization.
 | ------- |
 | [0002-add-two-numbers](https://github.com/sunnykumar022/leetcode-java/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sunnykumar022/leetcode-java/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0622-design-circular-queue](https://github.com/sunnykumar022/leetcode-java/tree/master/0622-design-circular-queue) |
 ## Design
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/sunnykumar022/leetcode-java/tree/master/0622-design-circular-queue) |
 | [1603-design-parking-system](https://github.com/sunnykumar022/leetcode-java/tree/master/1603-design-parking-system) |
 ## Enumeration
 |  |
@@ -353,4 +356,8 @@ My LeetCode solutions in Java with topic -wise organization.
 |  |
 | ------- |
 | [1095-find-in-mountain-array](https://github.com/sunnykumar022/leetcode-java/tree/master/1095-find-in-mountain-array) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/sunnykumar022/leetcode-java/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
