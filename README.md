@@ -20,6 +20,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [0088-merge-sorted-array](https://github.com/sunnykumar022/leetcode-java/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/sunnykumar022/leetcode-java/tree/master/0118-pascals-triangle) |
 | [0162-find-peak-element](https://github.com/sunnykumar022/leetcode-java/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sunnykumar022/leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/sunnykumar022/leetcode-java/tree/master/0179-largest-number) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sunnykumar022/leetcode-java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0485-max-consecutive-ones](https://github.com/sunnykumar022/leetcode-java/tree/master/0485-max-consecutive-ones) |
@@ -105,6 +106,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [0035-search-insert-position](https://github.com/sunnykumar022/leetcode-java/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/sunnykumar022/leetcode-java/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/sunnykumar022/leetcode-java/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sunnykumar022/leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sunnykumar022/leetcode-java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/sunnykumar022/leetcode-java/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sunnykumar022/leetcode-java/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -127,6 +129,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [0088-merge-sorted-array](https://github.com/sunnykumar022/leetcode-java/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sunnykumar022/leetcode-java/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/sunnykumar022/leetcode-java/tree/master/0151-reverse-words-in-a-string) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/sunnykumar022/leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/sunnykumar022/leetcode-java/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/sunnykumar022/leetcode-java/tree/master/0344-reverse-string) |
 | [0647-palindromic-substrings](https://github.com/sunnykumar022/leetcode-java/tree/master/0647-palindromic-substrings) |
