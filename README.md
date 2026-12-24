@@ -226,6 +226,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [0066-plus-one](https://github.com/sunnykumar022/leetcode-java/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/sunnykumar022/leetcode-java/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/sunnykumar022/leetcode-java/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/sunnykumar022/leetcode-java/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/sunnykumar022/leetcode-java/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/sunnykumar022/leetcode-java/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sunnykumar022/leetcode-java/tree/master/0628-maximum-product-of-three-numbers) |
@@ -375,4 +376,8 @@ My LeetCode solutions in Java with topic -wise organization.
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/sunnykumar022/leetcode-java/tree/master/0039-combination-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sunnykumar022/leetcode-java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
