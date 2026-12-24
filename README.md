@@ -14,6 +14,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sunnykumar022/leetcode-java/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sunnykumar022/leetcode-java/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/sunnykumar022/leetcode-java/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/sunnykumar022/leetcode-java/tree/master/0040-combination-sum-ii) |
 | [0048-rotate-image](https://github.com/sunnykumar022/leetcode-java/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/sunnykumar022/leetcode-java/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/sunnykumar022/leetcode-java/tree/master/0074-search-a-2d-matrix) |
@@ -378,6 +379,7 @@ My LeetCode solutions in Java with topic -wise organization.
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/sunnykumar022/leetcode-java/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/sunnykumar022/leetcode-java/tree/master/0040-combination-sum-ii) |
 | [0090-subsets-ii](https://github.com/sunnykumar022/leetcode-java/tree/master/0090-subsets-ii) |
 ## Brainteaser
 |  |
