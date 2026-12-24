@@ -18,6 +18,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [0066-plus-one](https://github.com/sunnykumar022/leetcode-java/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/sunnykumar022/leetcode-java/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/sunnykumar022/leetcode-java/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/sunnykumar022/leetcode-java/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/sunnykumar022/leetcode-java/tree/master/0118-pascals-triangle) |
 | [0162-find-peak-element](https://github.com/sunnykumar022/leetcode-java/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sunnykumar022/leetcode-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -323,6 +324,7 @@ My LeetCode solutions in Java with topic -wise organization.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0090-subsets-ii](https://github.com/sunnykumar022/leetcode-java/tree/master/0090-subsets-ii) |
 | [0187-repeated-dna-sequences](https://github.com/sunnykumar022/leetcode-java/tree/master/0187-repeated-dna-sequences) |
 | [0231-power-of-two](https://github.com/sunnykumar022/leetcode-java/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sunnykumar022/leetcode-java/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -376,6 +378,7 @@ My LeetCode solutions in Java with topic -wise organization.
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/sunnykumar022/leetcode-java/tree/master/0039-combination-sum) |
+| [0090-subsets-ii](https://github.com/sunnykumar022/leetcode-java/tree/master/0090-subsets-ii) |
 ## Brainteaser
 |  |
 | ------- |
