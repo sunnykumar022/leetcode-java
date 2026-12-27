@@ -177,6 +177,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [2864-maximum-odd-binary-number](https://github.com/sunnykumar022/leetcode-java/tree/master/2864-maximum-odd-binary-number) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/sunnykumar022/leetcode-java/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sunnykumar022/leetcode-java/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3894-traffic-signal-color](https://github.com/sunnykumar022/leetcode-java/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -189,6 +190,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sunnykumar022/leetcode-java/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/sunnykumar022/leetcode-java/tree/master/3360-stone-removal-game) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sunnykumar022/leetcode-java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/sunnykumar022/leetcode-java/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -247,6 +249,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/sunnykumar022/leetcode-java/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sunnykumar022/leetcode-java/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sunnykumar022/leetcode-java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/sunnykumar022/leetcode-java/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
