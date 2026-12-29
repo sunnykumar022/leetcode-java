@@ -227,6 +227,7 @@ My LeetCode solutions in Java with topic -wise organization.
 | [0002-add-two-numbers](https://github.com/sunnykumar022/leetcode-java/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/sunnykumar022/leetcode-java/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/sunnykumar022/leetcode-java/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/sunnykumar022/leetcode-java/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/sunnykumar022/leetcode-java/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/sunnykumar022/leetcode-java/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/sunnykumar022/leetcode-java/tree/master/0231-power-of-two) |
@@ -287,6 +288,7 @@ My LeetCode solutions in Java with topic -wise organization.
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sunnykumar022/leetcode-java/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/sunnykumar022/leetcode-java/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/sunnykumar022/leetcode-java/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/sunnykumar022/leetcode-java/tree/master/0509-fibonacci-number) |
 ## Memoization
